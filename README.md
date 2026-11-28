@@ -1,8 +1,7 @@
 </div>
 
 ### Interest
-- Data Analysis, Engineering and Visualization
-- Writing, Reading and Workout
+- Workout, Writing, Reading
 
 <div align=center>
 
